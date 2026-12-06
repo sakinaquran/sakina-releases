@@ -1,0 +1,46 @@
+# Release-only repository. App source is never published here.
+# This file is a guard against an accidental "git add ." from a project checkout.
+
+# Flutter / Dart source
+*.dart
+lib/
+test/
+.dart_tool/
+build/
+pubspec.yaml
+pubspec.lock
+analysis_options.yaml
+
+# Android / iOS / desktop source
+android/
+ios/
+windows/
+linux/
+macos/
+web/
+*.kt
+*.java
+*.gradle
+*.kts
+*.swift
+*.m
+*.h
+*.iml
+*.xcodeproj/
+*.xcworkspace/
+gradle/
+gradlew
+gradlew.bat
+
+# Signing material and keys
+*.jks
+*.keystore
+*.p12
+*.pfx
+key.properties
+*.pem
+*.key
+
+# Release files that belong in this repo
+!latest.json
+!README.md
