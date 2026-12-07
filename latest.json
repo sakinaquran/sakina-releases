@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.1/sakina_v1.0.1.apk",
-  "sha256": "daa90cdbb6d54b94836c2f08de3684801407d5490900a95566b3b13036505968",
-  "size": 115066643,
-  "notes": "## الجديد في الإصدار 1.0.1\n\n- انتقال كامل إلى المستودع الجديد: تنزيل التحديث وحزم الأدعية وصوتيات الأدعية وملف التحديث صارت تُطلب من sakinaquran/sakina-releases، والمرآة تبقى أولًا، والمستودع الجديد بديلًا.\n- إصلاح رابط مشاركة التطبيق ليُشير إلى المستودع الجديد.\n- لا تغيير في الشاشات ولا في المحتوى ولا في المصحف، ولا صلاحية جديدة.\n\n## What is new in 1.0.1\n\n- Everything moves to the new repository: the update file, the dua packs, the dua audio and the update manifest are now requested from sakinaquran/sakina-releases, with the mirror still first and the new repository as the fallback.\n- The share-the-app link now points at the new repository.\n- No screen, content or mushaf changes, and no new permission.\n"
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.2/sakina_v1.0.2.apk",
+  "sha256": "32532d2b3a26f515c542b56f8ca0b19a8a2b7f52ec48b98d8ee2e559f7f5d4d4",
+  "size": 115073812,
+  "notes": "- ودجة الصلاة القادمة على الشاشة الرئيسية: اسم الصلاة ووقتها، وعدّ تنازلي حي، وورد اليوم، وتفتح التطبيق على آخر شاشة كنت فيها. لا صلاحية جديدة.\n- A next-prayer home-screen widget: the prayer name and its time, a live countdown, and today's wird, and it opens the app on the screen you left. No new permission.\n\nSHA-256: `32532d2b3a26f515c542b56f8ca0b19a8a2b7f52ec48b98d8ee2e559f7f5d4d4`\n"
 }
