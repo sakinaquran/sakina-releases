@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.17",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.17/sakina_v1.0.17.apk",
-  "sha256": "8e064da77c04b7fd5ddbce911801f906d04b463f998427a2772ce634bcc017b2",
-  "size": 119681150,
-  "notes": "- شريط الحجم اتشال خلاص، هو والشريط اللي تحته.\n- دايرة الحجم بقت ظاهرة دايمًا وبتعرض المقاس الحالي، ولمسة عليها ترجّعك للمقاس الأصلي.\n- رأس الصفحة: الفراغ الكبير اللي فوق النص اتشال، والصفحة بقت تبدأ من فوق.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The size slider is gone, band and all.\n- The size circle is always shown, shows the current size, and a tap returns to the original size.\n- Page head: the empty band above the text is gone; the page now starts at the top.\n- No new permissions, no ads, no tracking."
+  "versionCode": 21,
+  "versionName": "1.0.20",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.20/sakina_v1.0.20.apk",
+  "sha256": "ae529a0067e5f0f63a44ae474d7e620d6fcc69cfd9f56496c4134b9a8ee51969",
+  "size": 119846113,
+  "notes": "- النسخة نفسها التي كانت تعمل عندك، مع إصلاح في تجميع الحزمة.\n- قاعدة بيانات المصحف المدمجة تُفتح مرة أخرى؛ كان ملفها الأصلي (sqlite3) مفقودًا من الحزمتين السابقتين.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The same build you were running, with a packaging fix.\n- The bundled mushaf database opens again; its native library was missing from the previous two packages.\n- No new permissions, no ads, no tracking."
 }
