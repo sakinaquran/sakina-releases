@@ -1,8 +1,8 @@
 {
- "versionCode": 16,
- "versionName": "1.0.15",
- "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.15/sakina_v1.0.15.apk",
- "sha256": "35e1f61cd754bbb5ae1884ad1952ed584bb8172d376cbf6a0345ffe2292ef219",
- "size": 119682098,
- "notes": "- شريط الحجم يُسحب الآن: تحريكه يغيّر حجم النصّ على الفور، والرقم المعروض يتبع الإصبع.\n- يبقى الشريط ظاهرًا ما دام الإصبع عليه، ولا يختفي إلا بعد ثانية من رفعه.\n- النصّ يفسح للشريط مكانًا في أسفل الصفحة، فلا يحجب الشريط سطرًا من سطور القراءة.\n- القرص والشريط يغيّران الحجم نفسه.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The size slider is draggable now: dragging it changes the text size at once, and the number shown follows the finger.\n- The slider stays on screen while a finger is on it, and fades a second after the finger lifts.\n- The text gives the slider its own band at the bottom of the page, so it never covers a line being read.\n- The pinch and the slider change the same size.\n- No new permissions, no ads, no tracking."
+ "versionCode": 17,
+ "versionName": "1.0.16",
+ "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.16/sakina_v1.0.16.apk",
+ "sha256": "96394a53d3b1c1b7eba5538bdc47fbb1d9de6be5c0739cbda39499451337fda0",
+ "size": 119684962,
+ "notes": "- التكبير في وضع النصّ لم يعد يعلّق: صار يأخذ مقاسات صحيحة فقط، ولم يبقَ يعيد رصف الصفحة كلها مع كل حركة إصبع.\n- التكبير يحفظ موضعك في الصفحة، فلا يعيدك إلى أوّلها.\n- الشريط يعرض الحجم الحقيقي، وكل درجات المدى صارت متاحة.\n- العمود الجانبي في الصفحة المصوّرة صار ينقل الصفحات.\n- الصفحة المصوّرة تُقصّ على كتلة نصّها نفسها في كل صفحة، فلا صفحة تميل يمينًا ولا يسارًا، ولا يظهر فوقها سطر مقصوص.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- Zooming the text view no longer hangs: it only takes whole sizes, and it no longer re-lays out the whole page on every finger movement.\n- Zooming keeps your place on the page instead of sending you back to its top.\n- The slider shows the true size, and every step of the range can now be reached.\n- The side column in the printed view now moves the pages.\n- Each printed page is cropped to its own text block, so no page sits a little to the left or right, and no clipped line shows above it.\n- No new permissions, no ads, no tracking."
 }
