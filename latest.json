@@ -1,8 +1,8 @@
 {
- "versionCode": 12,
- "versionName": "1.0.11",
- "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.11/sakina_v1.0.11.apk",
- "sha256": "e20e0b46210c1560a052e15b0e30bb8291770f59f60cea1408588a1fb70ab4ea",
- "size": 119741610,
- "notes": "- تذكير المراجعة: إشعار جديد يُرسَل فقط في الأيام التي عليها مراجعة، ويذكر عدد النطاقات المستحقة، ويفتح عند النقر مراجعة النطاق الأكثر تأجيلًا مباشرة.\n- صوت التذكير: مقطعان منطوقان مضمّنان داخل التطبيق، تختار بينهما من إعدادات المراجعة تحت «صوت التذكير»: «صوت أعمق» (الافتراضي) و«صوت أخف». ولا يتغيّر صوت أي تذكير آخر.\n- إعدادات المراجعة: مفتاح التذكير ووقته، وعدد النطاقات التي تراجعها في اليوم، وتعديل درج المراجعة نفسه (من خطوتين إلى ثماني خطوات، من يوم إلى ٣٦٥ يومًا) بدل الدرج الثابت ١/٣/٧/١٤/٣٠/٦٠.\n- حذف نطاق من الحفظ من شاشة المراجعة أو من قائمة النطاقات، بتأكيد واحد.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- Review reminder: a new notification sent only on days that have a review, saying how many ranges are due, and opening the review of the range that has waited longest when tapped.\n- Reminder sound: two spoken clips bundled with the app, chosen in the review settings under \"Reminder sound\": Deeper voice (default) and Lighter voice. No other reminder's sound changes.\n- Review settings: the reminder switch and its time, how many ranges you review a day, and the review ladder itself (two to eight steps, one to 365 days) instead of the fixed 1/3/7/14/30/60.\n- Delete a memorisation range from the review screen or the range list, with one confirmation.\n- No new permissions, no ads, no tracking."
+ "versionCode": 13,
+ "versionName": "1.0.12",
+ "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.12/sakina_v1.0.12.apk",
+ "sha256": "5f0ba6c623519ebdf8c9930806f02949af5b87f678772e2fabdc571d6eb717ee",
+ "size": 119719306,
+ "notes": "- صفحة المصحف المصوّرة صارت رأسية فقط: تُعرض بعرض الشاشة، والتمرير رأسي، والسحب يقلب الصفحة. أُزيل الوضع الأفقي والتكبير الأفقي.\n- القرص بإصبعين على الصفحة المصوّرة يفتح النصّ على الصفحة نفسها بخطوة حجم أكبر، لأن الصفحة صورة لا يتغيّر فيها موضع نهاية السطر، والنصّ هو الذي يعيد ترتيب السطور ويكمل تحتها.\n- تنبيه من سطر واحد يظهر أول مرة فقط، ويُغلق بلمسة.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The printed page is vertical only: drawn to the screen width, scrolled up and down, swiped to turn the page. The sideways mode and sideways zoom are gone.\n- A two-finger pinch on the printed page opens the text view on the same page, one size step bigger: the page is a picture and its line ends cannot move, so the text is what reflows and carries on below.\n- A one-line hint appears the first time only, and closes with a tap.\n- No new permissions, no ads, no tracking."
 }
