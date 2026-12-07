@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "1.0.18",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.18/sakina_v1.0.18.apk",
-  "sha256": "24216bcc6b0ccc84420e265dadd6982831a81cb3046be415a5e0c3b9d1ff31e8",
-  "size": 118806849,
-  "notes": "- التكبير في نسخة النص بقى أخف، والسكرول مبقاش يقف بعد التكبير.\n- نسخة النص الجديدة لسه شغالين عليها وجاية في التحديث اللي بعده.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- Zooming the text reader is lighter, and the scroll no longer stops after a zoom.\n- The new text renderer is still in progress and comes next.\n- No new permissions, no ads, no tracking."
+  "versionCode": 20,
+  "versionName": "1.0.19",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.19/sakina_v1.0.19.apk",
+  "sha256": "8b321dbe597117b148d0498f4f8e79f1fa58daa3344a0a39125eff9c57684456",
+  "size": 118810729,
+  "notes": "- الإطار الزخرفي رجع في نسخة النص، وتقدر تشيله من الإعدادات.\n- «رأس الصفحة» بقى شغال في نسخة النص.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The ornamental frame is back in the text reader, and the setting turns it off.\n- «Page head» now works in the text reader.\n- No new permissions, no ads, no tracking."
 }
