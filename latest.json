@@ -1,8 +1,8 @@
 {
- "versionCode": 9,
- "versionName": "1.0.8",
- "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.8/sakina_v1.0.8.apk",
- "sha256": "626925969dec9cd2cdf74937d5efd6f13fd3a056246829837b18373b6fac01b4",
- "size": 119662886,
- "notes": "- التشغيل في الحفظ والمراجعة: ينتقل النطاق المحدد بين الآيات بالترتيب، وزر التكرار يعيد النطاق كاملًا بدل تكرار الآية الواحدة.\n- جداول توقيت الآيات: يُدمج سطر البسملة في الآية الأولى، ويُرفض الجدول الذي لا يوافق ملف الصوت ويُعاد جلبه، وتُهمَل الجداول المخزّنة من نسخ سابقة.\n- استقرار التشغيل: تعذّر الانتقال بين الآيات لم يعد يوقف النطاق، وانقطاع حالة المشغّل لم يعد ينهيه.\n- التحديثات: يُعتمد أحدث بيان إصدار حتى لو تأخر بيان المرآة، ولا يُعرض تحديث ملفه غير متاح.\n- صياغة الإشعارات: تحويل تنبيه الصامت وتذكير الورد إلى العربية الفصحى.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n- Memorisation playback: a chosen range moves through its ayahs in order, and the repeat control repeats the whole range instead of the single ayah.\n- Ayah timing tables: the basmala row is merged into the first ayah, a table that does not match the audio file is refetched, and tables cached by earlier versions are ignored.\n- Playback stability: a failed seek no longer stops a range, and a player state change mid-range no longer ends it.\n- Updates: the newest release manifest wins even when the mirror is behind, and a build whose file is not available is never offered.\n- Notification wording: the silent-mode note and the wird reminder now use formal Arabic.\n- No new permission, no ads, no tracking.\n"
+ "versionCode": 10,
+ "versionName": "1.0.9",
+ "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.9/sakina_v1.0.9.apk",
+ "sha256": "47ce772fd1bf814afebc2626ff3bd317364bb0896e5d764e66cd96f29ee41605",
+ "size": 119661198,
+ "notes": "- علامة الآية الملوّنة تغطّي الآن كل أسطر الآية، فلا تقطعها بعد اليوم.\n- صفحة المصحف المصوّرة: الوضع العمودي بعرض الشاشة تمامًا مع تمرير عمودي فقط، والوضع الأفقي يعرض الصفحة كاملة مع التكبير والتحريك داخل الصفحة.\n- نصّ المصحف في وضع التتابع: تُحفظ فواصل الأسطر المطبوعة، ولا تمرير أفقي أبدًا، ويظهر زرّ ينقلك إلى الوضع بصفحات حيث يتغيّر حجم الخط بالقرص.\n- إشعارات الأذان بالعربية الفصحى.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n- A coloured ayah mark now covers every line of the ayah instead of cutting through it.\n- Printed page: vertical mode fits the screen width with downward scrolling only; horizontal mode shows the whole page, with pinch-zoom and panning inside the page.\n- Text mushaf, flow mode: the printed line breaks are kept and nothing scrolls sideways; a button opens the paged mode, where pinch changes the font size.\n- Adhan notifications in formal Arabic.\n- No new permission, no ads, no tracking.\n"
 }
