@@ -1,8 +1,8 @@
 {
- "versionCode": 13,
- "versionName": "1.0.12",
- "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.12/sakina_v1.0.12.apk",
- "sha256": "5f0ba6c623519ebdf8c9930806f02949af5b87f678772e2fabdc571d6eb717ee",
- "size": 119719306,
- "notes": "- صفحة المصحف المصوّرة صارت رأسية فقط: تُعرض بعرض الشاشة، والتمرير رأسي، والسحب يقلب الصفحة. أُزيل الوضع الأفقي والتكبير الأفقي.\n- القرص بإصبعين على الصفحة المصوّرة يفتح النصّ على الصفحة نفسها بخطوة حجم أكبر، لأن الصفحة صورة لا يتغيّر فيها موضع نهاية السطر، والنصّ هو الذي يعيد ترتيب السطور ويكمل تحتها.\n- تنبيه من سطر واحد يظهر أول مرة فقط، ويُغلق بلمسة.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The printed page is vertical only: drawn to the screen width, scrolled up and down, swiped to turn the page. The sideways mode and sideways zoom are gone.\n- A two-finger pinch on the printed page opens the text view on the same page, one size step bigger: the page is a picture and its line ends cannot move, so the text is what reflows and carries on below.\n- A one-line hint appears the first time only, and closes with a tap.\n- No new permissions, no ads, no tracking."
+ "versionCode": 14,
+ "versionName": "1.0.13",
+ "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.13/sakina_v1.0.13.apk",
+ "sha256": "0b6a11e78255429441e62e0851c58bda2338d831f39817c5f90ce0a28f6b3d2f",
+ "size": 119679902,
+ "notes": "- نصّ المصحف يقلب صفحاته رأسيًا: سحب لأعلى وأسفل، ولا شيء في القارئ يتحرّك يمينًا أو يسارًا تحت الإصبع.\n- أُزيل خيار «تقليب أفقي / تمرير عمودي» من إعدادات القارئ، وأُزيل السطر الذي كان يدلّ على وضع أفقي لتكبير الخط: التكبير بالقرص في مكانه.\n- الصفحة المصوّرة رأسية كما هي، والقرص عليها يفتح النصّ على الصفحة نفسها بخطوة حجم أكبر.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The Quran text turns its pages up and down: swipe vertically, and nothing in the reader moves sideways under a finger.\n- The \"horizontal / vertical\" switch is gone from the reader settings, and so is the line that pointed at a sideways mode for a bigger size: the size changes by pinch, in place.\n- The printed page stays vertical, and a pinch on it opens the text on the same page one size step bigger.\n- No new permissions, no ads, no tracking."
 }
