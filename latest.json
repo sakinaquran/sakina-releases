@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.7/sakina_v1.0.7.apk",
-  "sha256": "d7280a900430abad9636bad95cab4b536145ae04be035cbe2769245b8b060710",
-  "size": 119658374,
-  "notes": "- منتقي الإطار في بطاقة المشاركة: ستة إطارات، والاختيار يحلّ محل الإطار الافتراضي ويُحفظ على الجهاز.\n- الإطارات نفسها التي تستخدمها بطاقة الإشعار، مع نسخة بمقاس البطاقة كي لا تتشوّه الزوايا.\n- مشاركة الحديث بطاقةً من صفحة الحديث: المتن كاملاً، ومعه الدرجة والصحابي والتخريج المختصر.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n- Frame picker on the share card: six frames, and the pick replaces the default border and is saved on the device.\n- The same frames the notification card uses, with a card-shaped variant so the corners keep their shape.\n- Share a hadith as a card from the hadith reader: the full matn with its grade, companion and short attribution.\n- No new permission, no ads, no tracking.\n"
+ "versionCode": 9,
+ "versionName": "1.0.8",
+ "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.8/sakina_v1.0.8.apk",
+ "sha256": "626925969dec9cd2cdf74937d5efd6f13fd3a056246829837b18373b6fac01b4",
+ "size": 119662886,
+ "notes": "- التشغيل في الحفظ والمراجعة: ينتقل النطاق المحدد بين الآيات بالترتيب، وزر التكرار يعيد النطاق كاملًا بدل تكرار الآية الواحدة.\n- جداول توقيت الآيات: يُدمج سطر البسملة في الآية الأولى، ويُرفض الجدول الذي لا يوافق ملف الصوت ويُعاد جلبه، وتُهمَل الجداول المخزّنة من نسخ سابقة.\n- استقرار التشغيل: تعذّر الانتقال بين الآيات لم يعد يوقف النطاق، وانقطاع حالة المشغّل لم يعد ينهيه.\n- التحديثات: يُعتمد أحدث بيان إصدار حتى لو تأخر بيان المرآة، ولا يُعرض تحديث ملفه غير متاح.\n- صياغة الإشعارات: تحويل تنبيه الصامت وتذكير الورد إلى العربية الفصحى.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n- Memorisation playback: a chosen range moves through its ayahs in order, and the repeat control repeats the whole range instead of the single ayah.\n- Ayah timing tables: the basmala row is merged into the first ayah, a table that does not match the audio file is refetched, and tables cached by earlier versions are ignored.\n- Playback stability: a failed seek no longer stops a range, and a player state change mid-range no longer ends it.\n- Updates: the newest release manifest wins even when the mirror is behind, and a build whose file is not available is never offered.\n- Notification wording: the silent-mode note and the wird reminder now use formal Arabic.\n- No new permission, no ads, no tracking.\n"
 }
