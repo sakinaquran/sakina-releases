@@ -1,8 +1,8 @@
 {
- "versionCode": 17,
- "versionName": "1.0.16",
- "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.16/sakina_v1.0.16.apk",
- "sha256": "96394a53d3b1c1b7eba5538bdc47fbb1d9de6be5c0739cbda39499451337fda0",
- "size": 119684962,
- "notes": "- التكبير في وضع النصّ لم يعد يعلّق: صار يأخذ مقاسات صحيحة فقط، ولم يبقَ يعيد رصف الصفحة كلها مع كل حركة إصبع.\n- التكبير يحفظ موضعك في الصفحة، فلا يعيدك إلى أوّلها.\n- الشريط يعرض الحجم الحقيقي، وكل درجات المدى صارت متاحة.\n- العمود الجانبي في الصفحة المصوّرة صار ينقل الصفحات.\n- الصفحة المصوّرة تُقصّ على كتلة نصّها نفسها في كل صفحة، فلا صفحة تميل يمينًا ولا يسارًا، ولا يظهر فوقها سطر مقصوص.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- Zooming the text view no longer hangs: it only takes whole sizes, and it no longer re-lays out the whole page on every finger movement.\n- Zooming keeps your place on the page instead of sending you back to its top.\n- The slider shows the true size, and every step of the range can now be reached.\n- The side column in the printed view now moves the pages.\n- Each printed page is cropped to its own text block, so no page sits a little to the left or right, and no clipped line shows above it.\n- No new permissions, no ads, no tracking."
+  "versionCode": 18,
+  "versionName": "1.0.17",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.16/sakina_v1.0.16.apk",
+  "sha256": "8e064da77c04b7fd5ddbce911801f906d04b463f998427a2772ce634bcc017b2",
+  "size": 119681150,
+  "notes": "- التكبير في وضع النصّ لم يعد يعلّق: صار يأخذ مقاسات صحيحة فقط، ولم يبقَ يعيد رصف الصفحة كلها مع كل حركة إصبع.\n- التكبير يحفظ موضعك في الصفحة، فلا يعيدك إلى أوّلها.\n- الشريط يعرض الحجم الحقيقي، وكل درجات المدى صارت متاحة.\n- العمود الجانبي في الصفحة المصوّرة صار ينقل الصفحات.\n- الصفحة المصوّرة تُقصّ على كتلة نصّها نفسها في كل صفحة، فلا صفحة تميل يمينًا ولا يسارًا، ولا يظهر فوقها سطر مقصوص.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- Zooming the text view no longer hangs: it only takes whole sizes, and it no longer re-lays out the whole page on every finger movement.\n- Zooming keeps your place on the page instead of sending you back to its top.\n- The slider shows the true size, and every step of the range can now be reached.\n- The side column in the printed view now moves the pages.\n- Each printed page is cropped to its own text block, so no page sits a little to the left or right, and no clipped line shows above it.\n- No new permissions, no ads, no tracking."
 }
