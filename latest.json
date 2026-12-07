@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.5/sakina_v1.0.5.apk",
-  "sha256": "84583d5a3f912e841de0ac4600fa4abede71b1a456c9c4842462f24b79288ecf",
-  "size": 115132380,
-  "notes": "- الحفظ والمراجعة: النطاق يُشغَّل كاملًا بالترتيب، مع تكرار كل آية بالعدد المحدد، وعدّاد يبيّن موضع الآية من النطاق.\n- «من الآية» و«إلى الآية»: تمرير باللمس مع الكتابة، داخل عدد آيات السورة، وبنفس أرقام الواجهة.\n- التقويم الهجري (أم القرى): صفحة تقويم شهرية، والتاريخ الهجري في الرئيسية وتبويب الصلاة ورأس صفحة المصحف، مع اختيار التقويم من الإعدادات.\n- القراءة: الوضع الرأسي افتراضي، وصفحات المصحف المطبوع تحت بعضها، مع بقاء الوضع الأفقي متاحًا.\n- القائمة الجانبية: إزالة «التمرير التلقائي».\n- لا صلاحية جديدة.\n- Memorisation and review: a range plays through in order, repeating each ayah the set number of times, with a counter showing where the range has reached.\n- From ayah and To ayah: touch scroll and typing together, clamped to the surah's ayah count, in the app's own numerals.\n- Hijri calendar (Umm al-Qura): a month page, the Hijri date on the home screen, the prayer tab and the mushaf page header, and a calendar choice in settings.\n- Reading: vertical is now the default, with printed mushaf pages stacked one under the other; the horizontal mode stays available.\n- Side drawer: the auto-scroll entry is removed.\n- No new permission.\n"
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.6/sakina_v1.0.6.apk",
+  "sha256": "cc0cf982772842d5020d1a95784116190601b492065d8733204eae5915b28721",
+  "size": 118774869,
+  "notes": "- قسم الحديث: ٣٥٨٢ حديثًا من موسوعة الأحاديث النبوية (هدي النبي)، مضمَّنة في التطبيق وتعمل من أول تشغيل.\n- بحث عربي يتجاوز التشكيل وصيغ الألف والهمزة والتاء المربوطة، ويطابق الكلمة بأداة التعريف وحروف الجر.\n- مرشّحات: القسم، والدرجة، والصحابي، والكتاب والمصدر، مع عدد بجانب كل قيمة، وتُجمع مع البحث ومع بعضها.\n- قائمة القرّاء تُجلب من الشبكة مع نسخة مضمَّنة في التطبيق، فإضافة قارئ جديد لا تحتاج تحديثًا للتطبيق.\n- إسناد الحديث مذكور في صفحة «عن التطبيق».\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n- Hadith section: 3,582 hadiths from the HadeethEnc encyclopedia, bundled in the app and working from first launch.\n- Arabic search that ignores diacritics and alef, hamza and taa-marbuta variants, and matches a word with or without its article and prepositions.\n- Filters: section, grade, companion, book and source, each value carrying its count, combining with the search and with each other.\n- The reciter list is fetched with a bundled copy in the app, so adding a reciter no longer needs an app update.\n- The hadith source is credited on the About page.\n- No new permission, no ads, no tracking.\n"
 }
