@@ -1,8 +1,8 @@
 {
- "versionCode": 14,
- "versionName": "1.0.13",
- "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.13/sakina_v1.0.13.apk",
- "sha256": "0b6a11e78255429441e62e0851c58bda2338d831f39817c5f90ce0a28f6b3d2f",
- "size": 119679902,
- "notes": "- نصّ المصحف يقلب صفحاته رأسيًا: سحب لأعلى وأسفل، ولا شيء في القارئ يتحرّك يمينًا أو يسارًا تحت الإصبع.\n- أُزيل خيار «تقليب أفقي / تمرير عمودي» من إعدادات القارئ، وأُزيل السطر الذي كان يدلّ على وضع أفقي لتكبير الخط: التكبير بالقرص في مكانه.\n- الصفحة المصوّرة رأسية كما هي، والقرص عليها يفتح النصّ على الصفحة نفسها بخطوة حجم أكبر.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The Quran text turns its pages up and down: swipe vertically, and nothing in the reader moves sideways under a finger.\n- The \"horizontal / vertical\" switch is gone from the reader settings, and so is the line that pointed at a sideways mode for a bigger size: the size changes by pinch, in place.\n- The printed page stays vertical, and a pinch on it opens the text on the same page one size step bigger.\n- No new permissions, no ads, no tracking."
+ "versionCode": 15,
+ "versionName": "1.0.14",
+ "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.14/sakina_v1.0.14.apk",
+ "sha256": "8522dccdf05f4e418936729837fb63054d51fa18810183121f81ae3851b46cf4",
+ "size": 119681986,
+ "notes": "- شريط لحجم النصّ يظهر مع القرص في وضع النصّ، يعرض الحجم الحالي ويتحرّك مع الإصبع، ويختفي بعد لحظة من رفع الإصبع. ولمسة على شارة الحجم تفتحه، وفيه زرّ للعودة إلى ١٠٠٪.\n- لا شيء يتحرّك يمينًا أو يسارًا في أي حجم، والصفحة المصوّرة لا تتكبّر أبدًا.\n- أُزيل عنوان الموقع القديم من قائمة تحديثات التطبيق؛ تحديث التطبيق يقرأ الآن ملف GitHub وحده.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- A text-size slider that appears with the pinch in the text view, shows the current size, follows the finger, and fades a moment after the pinch ends. Tapping the size pill opens it too, and it carries a button back to 100%.\n- Nothing moves sideways at any size, and the printed page picture never scales.\n- The old site address is removed from the app's update list; the updater now reads the GitHub manifest only.\n- No new permissions, no ads, no tracking."
 }
