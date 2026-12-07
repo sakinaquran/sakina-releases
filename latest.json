@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.3/sakina_v1.0.3.apk",
-  "sha256": "b1e734861b2d69c9fc398ac13d81338aaf3b971559edf8fa360a4474459f1271",
-  "size": 115084964,
-  "notes": "- قسم حفظ ومراجعة: نطاقات حفظ بمواعيد مراجعة متدرّجة (يوم ثم ٣ ثم ٧ ثم ١٤ ثم ٣٠ ثم ٦٠)، وشاشة مراجعة تسمعك المقطع وتعلّمه، وشريحة على الرئيسية تنبّهك بما حان موعده، ودرج بهوية التطبيق الجديدة. لا صلاحية جديدة.\n- A memorisation and review section: hifz ranges with a widening review schedule, a review screen that plays the passage and takes your mark, a home chip for what is due, and a drawer in the app's own colours. No new permission.\n"
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.4/sakina_v1.0.4.apk",
+  "sha256": "3fb1736ecb9f06dd31796c0dca4b7dfd6872ef3cbcef70544b1e171206fd79d5",
+  "size": 115085108,
+  "notes": "- الرئيسية: قسم القرآن بقى تحت بطاقة الصلاة مباشرة، والتذكيرات بعده. والمصحف: شريط السورة والجزء على الخط الفاصل، ورقم الصفحة ملاصق له من أعلى. لا صلاحية جديدة.\n- Home: the Quran block now sits directly under the prayer card, with reminders after it. Mushaf: the surah and juz band sits on the dividing rule, with the page number tight above it. No new permission.\n"
 }
