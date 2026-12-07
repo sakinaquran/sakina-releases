@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.4/sakina_v1.0.4.apk",
-  "sha256": "3fb1736ecb9f06dd31796c0dca4b7dfd6872ef3cbcef70544b1e171206fd79d5",
-  "size": 115085108,
-  "notes": "- الرئيسية: قسم القرآن بقى تحت بطاقة الصلاة مباشرة، والتذكيرات بعده. والمصحف: شريط السورة والجزء على الخط الفاصل، ورقم الصفحة ملاصق له من أعلى. لا صلاحية جديدة.\n- Home: the Quran block now sits directly under the prayer card, with reminders after it. Mushaf: the surah and juz band sits on the dividing rule, with the page number tight above it. No new permission.\n"
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.5/sakina_v1.0.5.apk",
+  "sha256": "84583d5a3f912e841de0ac4600fa4abede71b1a456c9c4842462f24b79288ecf",
+  "size": 115132380,
+  "notes": "- الحفظ والمراجعة: النطاق يُشغَّل كاملًا بالترتيب، مع تكرار كل آية بالعدد المحدد، وعدّاد يبيّن موضع الآية من النطاق.\n- «من الآية» و«إلى الآية»: تمرير باللمس مع الكتابة، داخل عدد آيات السورة، وبنفس أرقام الواجهة.\n- التقويم الهجري (أم القرى): صفحة تقويم شهرية، والتاريخ الهجري في الرئيسية وتبويب الصلاة ورأس صفحة المصحف، مع اختيار التقويم من الإعدادات.\n- القراءة: الوضع الرأسي افتراضي، وصفحات المصحف المطبوع تحت بعضها، مع بقاء الوضع الأفقي متاحًا.\n- القائمة الجانبية: إزالة «التمرير التلقائي».\n- لا صلاحية جديدة.\n- Memorisation and review: a range plays through in order, repeating each ayah the set number of times, with a counter showing where the range has reached.\n- From ayah and To ayah: touch scroll and typing together, clamped to the surah's ayah count, in the app's own numerals.\n- Hijri calendar (Umm al-Qura): a month page, the Hijri date on the home screen, the prayer tab and the mushaf page header, and a calendar choice in settings.\n- Reading: vertical is now the default, with printed mushaf pages stacked one under the other; the horizontal mode stays available.\n- Side drawer: the auto-scroll entry is removed.\n- No new permission.\n"
 }
