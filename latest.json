@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "1.0.21",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.21/sakina_v1.0.21.apk",
-  "sha256": "c4f1004e7c3338e5103cadc95bce470cd802c24390c2c22fef5242fb10feafe3",
-  "size": 119685046,
-  "notes": "- مقاس النصّ الافتراضي بقى بحجم تظهر معه الصفحة كاملة على الشاشة، وأقلّ مسافة بين السطور بقت كافية إن علامات الآيات ما تلمسش السطر اللي فوقها أو تحتها.\n- التكبير فضل حرّ زي ما هو، ولو الصفحة كبرت عن الشاشة تقدر تمرّر جواها.\n- إصلاح تمرير قارئ النصّ، و«رأس الصفحة» شغّال فيه.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The default text size now shows a whole printed page on screen, and the minimum line spacing keeps ayah markers clear of the lines above and below.\n- Zoom stays free; when a page is larger than the screen you scroll inside it.\n- Reader scrolling fix, and «Page head» works in the text reader.\n- No new permissions, no ads, no tracking."
+  "versionCode": 23,
+  "versionName": "1.0.22",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.22/sakina_v1.0.22.apk",
+  "sha256": "a30a83f333110240cb8b5756a708910b6a5c11c080d05227e41fc9114f14583c",
+  "size": 119685214,
+  "notes": "- إصلاح سبب تعطّل التمرير في التطبيق: كان قارئ المصحف يرفع سعة ذاكرة الصور إلى 300 ميغابايت ولا يعيدها عند الخروج، ويحفظ سبع صفحات مسبقًا مع كل انتقال، فتمتلئ الذاكرة ويتوقف التمرير في بقية الشاشات. صارت السعة 96 ميغابايت وتُستعاد عند مغادرة القارئ، والحفظ المسبق ثلاث صفحات فقط.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- Fixed the app-wide scroll stall: the mushaf reader raised the image cache to 300 MB and never restored it on exit, and precached seven pages on every page turn, which filled memory and stalled scrolling on other screens. The cache is now 96 MB, restored when the reader closes, and three pages are precached.\n- No new permissions, no ads, no tracking."
 }
