@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.6/sakina_v1.0.6.apk",
-  "sha256": "cc0cf982772842d5020d1a95784116190601b492065d8733204eae5915b28721",
-  "size": 118774869,
-  "notes": "- قسم الحديث: ٣٥٨٢ حديثًا من موسوعة الأحاديث النبوية (هدي النبي)، مضمَّنة في التطبيق وتعمل من أول تشغيل.\n- بحث عربي يتجاوز التشكيل وصيغ الألف والهمزة والتاء المربوطة، ويطابق الكلمة بأداة التعريف وحروف الجر.\n- مرشّحات: القسم، والدرجة، والصحابي، والكتاب والمصدر، مع عدد بجانب كل قيمة، وتُجمع مع البحث ومع بعضها.\n- قائمة القرّاء تُجلب من الشبكة مع نسخة مضمَّنة في التطبيق، فإضافة قارئ جديد لا تحتاج تحديثًا للتطبيق.\n- إسناد الحديث مذكور في صفحة «عن التطبيق».\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n- Hadith section: 3,582 hadiths from the HadeethEnc encyclopedia, bundled in the app and working from first launch.\n- Arabic search that ignores diacritics and alef, hamza and taa-marbuta variants, and matches a word with or without its article and prepositions.\n- Filters: section, grade, companion, book and source, each value carrying its count, combining with the search and with each other.\n- The reciter list is fetched with a bundled copy in the app, so adding a reciter no longer needs an app update.\n- The hadith source is credited on the About page.\n- No new permission, no ads, no tracking.\n"
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.7/sakina_v1.0.7.apk",
+  "sha256": "d7280a900430abad9636bad95cab4b536145ae04be035cbe2769245b8b060710",
+  "size": 119658374,
+  "notes": "- منتقي الإطار في بطاقة المشاركة: ستة إطارات، والاختيار يحلّ محل الإطار الافتراضي ويُحفظ على الجهاز.\n- الإطارات نفسها التي تستخدمها بطاقة الإشعار، مع نسخة بمقاس البطاقة كي لا تتشوّه الزوايا.\n- مشاركة الحديث بطاقةً من صفحة الحديث: المتن كاملاً، ومعه الدرجة والصحابي والتخريج المختصر.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n- Frame picker on the share card: six frames, and the pick replaces the default border and is saved on the device.\n- The same frames the notification card uses, with a card-shaped variant so the corners keep their shape.\n- Share a hadith as a card from the hadith reader: the full matn with its grade, companion and short attribution.\n- No new permission, no ads, no tracking.\n"
 }
