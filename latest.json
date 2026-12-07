@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "1.0.19",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.19/sakina_v1.0.19.apk",
-  "sha256": "8b321dbe597117b148d0498f4f8e79f1fa58daa3344a0a39125eff9c57684456",
-  "size": 118810729,
-  "notes": "- الإطار الزخرفي رجع في نسخة النص، وتقدر تشيله من الإعدادات.\n- «رأس الصفحة» بقى شغال في نسخة النص.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The ornamental frame is back in the text reader, and the setting turns it off.\n- «Page head» now works in the text reader.\n- No new permissions, no ads, no tracking."
+  "versionCode": 18,
+  "versionName": "1.0.17",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.17/sakina_v1.0.17.apk",
+  "sha256": "8e064da77c04b7fd5ddbce911801f906d04b463f998427a2772ce634bcc017b2",
+  "size": 119681150,
+  "notes": "- شريط الحجم اتشال خلاص، هو والشريط اللي تحته.\n- دايرة الحجم بقت ظاهرة دايمًا وبتعرض المقاس الحالي، ولمسة عليها ترجّعك للمقاس الأصلي.\n- رأس الصفحة: الفراغ الكبير اللي فوق النص اتشال، والصفحة بقت تبدأ من فوق.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The size slider is gone, band and all.\n- The size circle is always shown, shows the current size, and a tap returns to the original size.\n- Page head: the empty band above the text is gone; the page now starts at the top.\n- No new permissions, no ads, no tracking."
 }
