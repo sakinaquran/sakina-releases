@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.17",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.17/sakina_v1.0.17.apk",
-  "sha256": "8e064da77c04b7fd5ddbce911801f906d04b463f998427a2772ce634bcc017b2",
-  "size": 119681150,
-  "notes": "- شريط الحجم اتشال خلاص، هو والشريط اللي تحته.\n- دايرة الحجم بقت ظاهرة دايمًا وبتعرض المقاس الحالي، ولمسة عليها ترجّعك للمقاس الأصلي.\n- رأس الصفحة: الفراغ الكبير اللي فوق النص اتشال، والصفحة بقت تبدأ من فوق.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The size slider is gone, band and all.\n- The size circle is always shown, shows the current size, and a tap returns to the original size.\n- Page head: the empty band above the text is gone; the page now starts at the top.\n- No new permissions, no ads, no tracking."
+  "versionCode": 19,
+  "versionName": "1.0.18",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.18/sakina_v1.0.18.apk",
+  "sha256": "24216bcc6b0ccc84420e265dadd6982831a81cb3046be415a5e0c3b9d1ff31e8",
+  "size": 118806849,
+  "notes": "- التكبير في نسخة النص بقى أخف، والسكرول مبقاش يقف بعد التكبير.\n- نسخة النص الجديدة لسه شغالين عليها وجاية في التحديث اللي بعده.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- Zooming the text reader is lighter, and the scroll no longer stops after a zoom.\n- The new text renderer is still in progress and comes next.\n- No new permissions, no ads, no tracking."
 }
