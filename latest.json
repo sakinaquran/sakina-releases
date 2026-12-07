@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.1/sakina_v1.0.1.apk",
-  "sha256": "2f3d8b81e2a6cb6554f67e3eb84fc2c50a2003af137966e116e176a91e0f9b67",
-  "size": 114290655,
-  "notes": "• رقم الصفحة صار صغيرًا في هامش أسفل الصفحة مع علامة الحفظ، خارج عمود النص كما في المصحف المطبوع: لا شريط ولا ميدالية بين السطور.\n• ارتفاع الصفحة كما هو، فلا يقفز موضع القراءة عند التمرير.\n• أول تحديث يُثبَّت من داخل التطبيق بعد 1.0.0.\n"
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.0-r2/sakina_v1.0.0.apk",
+  "sha256": "151a8a0cd1df315394d9b9a0ef4cf72865fcf86872f0868f752db5262cff07fd",
+  "size": 115066615,
+  "notes": "- إعادة ترقيم الإصدار: الاسم 1.0.0 من جديد ورقم البناء يبدأ من 1. ولأن رقم البناء بدأ من جديد، فالتطبيق على إصدار أسبق لا يُعرض عليه هذا الإصدار تلقائيًا؛ التثبيت هنا يدوي مرة واحدة. لا صلاحية جديدة.\n- Version renumbering: the name is 1.0.0 again and the build number starts over at 1. Because the build number restarts, a phone on an earlier build is not offered this one automatically; this install is manual, once. No new permission."
 }
