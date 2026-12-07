@@ -1,8 +1,8 @@
 {
- "versionCode": 15,
- "versionName": "1.0.14",
- "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.14/sakina_v1.0.14.apk",
- "sha256": "8522dccdf05f4e418936729837fb63054d51fa18810183121f81ae3851b46cf4",
- "size": 119681986,
- "notes": "- شريط لحجم النصّ يظهر مع القرص في وضع النصّ، يعرض الحجم الحالي ويتحرّك مع الإصبع، ويختفي بعد لحظة من رفع الإصبع. ولمسة على شارة الحجم تفتحه، وفيه زرّ للعودة إلى ١٠٠٪.\n- لا شيء يتحرّك يمينًا أو يسارًا في أي حجم، والصفحة المصوّرة لا تتكبّر أبدًا.\n- أُزيل عنوان الموقع القديم من قائمة تحديثات التطبيق؛ تحديث التطبيق يقرأ الآن ملف GitHub وحده.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- A text-size slider that appears with the pinch in the text view, shows the current size, follows the finger, and fades a moment after the pinch ends. Tapping the size pill opens it too, and it carries a button back to 100%.\n- Nothing moves sideways at any size, and the printed page picture never scales.\n- The old site address is removed from the app's update list; the updater now reads the GitHub manifest only.\n- No new permissions, no ads, no tracking."
+ "versionCode": 16,
+ "versionName": "1.0.15",
+ "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.15/sakina_v1.0.15.apk",
+ "sha256": "35e1f61cd754bbb5ae1884ad1952ed584bb8172d376cbf6a0345ffe2292ef219",
+ "size": 119682098,
+ "notes": "- شريط الحجم يُسحب الآن: تحريكه يغيّر حجم النصّ على الفور، والرقم المعروض يتبع الإصبع.\n- يبقى الشريط ظاهرًا ما دام الإصبع عليه، ولا يختفي إلا بعد ثانية من رفعه.\n- النصّ يفسح للشريط مكانًا في أسفل الصفحة، فلا يحجب الشريط سطرًا من سطور القراءة.\n- القرص والشريط يغيّران الحجم نفسه.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The size slider is draggable now: dragging it changes the text size at once, and the number shown follows the finger.\n- The slider stays on screen while a finger is on it, and fades a second after the finger lifts.\n- The text gives the slider its own band at the bottom of the page, so it never covers a line being read.\n- The pinch and the slider change the same size.\n- No new permissions, no ads, no tracking."
 }
