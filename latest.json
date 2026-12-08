@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.28",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.28/sakina_v1.0.28.apk",
-  "sha256": "8732292beac36865986b2c27bbc3f9c329016ffab4211ac6a75d007f0798e812",
-  "size": 119715398,
-  "notes": "- صفحة المصحف رجعت إلى نسختها الأولى: صور صفحات مصحف المدينة كما هي، تُقلب كالكتاب، مع تكبير يبقي الخط حادًّا.\n- شريط الصفحة القديم رجع: عرض، طول، تصغير، تكبير، ملء الشاشة.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The mushaf page is back to its first version: the Madinah page images as they are, turned like a book, with a zoom that keeps the strokes sharp.\n- The page's old bar is back: fit width, fit height, zoom out, zoom in, fullscreen.\n- No new permissions, no ads, no tracking."
+  "versionCode": 30,
+  "versionName": "1.0.29",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.29/sakina_v1.0.29.apk",
+  "sha256": "ef5a5adbe4f9a8d506e9990c775a5527e7ea53f64e8ac0747ac39e4030ee08f0",
+  "size": 119720854,
+  "notes": "- المصحف كما كان في 1.0.7: صفحات مصحف المدينة كما هي، بعضها تحت بعض، وتظليل الآية بعرض السطر كما في المطبوع.\n- تكبير الصفحة بإصبعين، وتحريكها بعد التكبير، والرجوع إلى المقاس الطبيعي يتركه في مكانه.\n- صفحة النص كما كانت: أسطر المطبوع، وتُقلب من أعلى إلى أسفل.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع."
 }
