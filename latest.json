@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "1.0.25",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.25/sakina_v1.0.25.apk",
-  "sha256": "ba4d66244099f0e215a76e5078284dc35aa5dd4068066384af313ae15045e8b2",
-  "size": 119793798,
-  "notes": "- التلاوة تتبع القارئ: الآية التي تُتلى تُضاء في الصفحة، وفي صفحة المصحف المطبوع تنقلب الصفحة وحدها حين تتجاوز التلاوة الصفحة، وفي وضع النص يتبع القارئ الآية.\n- يعمل ذلك لآية واحدة، ولنطاق محفوظ، ولسورة كاملة.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The recitation follows the reader: the ayah being recited is lit on the page, the printed page turns by itself when the recitation moves past it, and in text mode the reader follows the ayah.\n- This works for a single ayah, for a memorisation range, and for a whole surah.\n- No new permissions, no ads, no tracking."
+  "versionCode": 27,
+  "versionName": "1.0.26",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.26/sakina_v1.0.26.apk",
+  "sha256": "f452f707ab8676714d2db9a16f35bffff6d07a70fff84516c1428e963866ae2a",
+  "size": 119799262,
+  "notes": "- موضع العلامة والتلاوة صار على الآية نفسها: الضغط على رقم الآية يضع العلامة عليها، والآية التي تُتلى هي التي تُضاء، لا التي قبلها.\n- زر شاشة كاملة: يخفي شريط التطبيق وشريط الهاتف، ويعودان بلمسة على الصفحة أو بزر الرجوع.\n- أدوات الصفحة المطبوعة رجعت: ملء العرض، ملء الطول، تكبير، شاشة كاملة.\n- وردة رقم الآية صارت بحجمها في مصحف المدينة، مقيسة على الصفحة المطبوعة.\n- الضغط على رقم الآية يحفظ موضع القراءة ويظهر «تم الحفظ» عند الرقم، والضغط المطوّل على الآية يفتح خياراتها.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The bookmark and the recitation now land on the ayah itself: a tap on the ayah number marks it, and the ayah being recited is the one that lights, not the one before it.\n- A fullscreen control hides the app bar and the phone's system bars, and a tap on the page or Back brings them back.\n- The printed page's controls are back: fit width, fit height, zoom, fullscreen.\n- The ayah rosette is now the size it has in the Madinah print, measured against the printed page.\n- A tap on the ayah number saves the reading position and shows «تم الحفظ» at the number, and a long-press on the ayah opens its actions.\n- No new permissions, no ads, no tracking."
 }
