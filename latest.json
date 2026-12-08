@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "1.0.23",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.23/sakina_v1.0.23.apk",
-  "sha256": "2eb2ff27e2e60b0d3c9290f73e4ed5500e9aa09525016c39410adc5ca0efb65e",
-  "size": 119779222,
-  "notes": "- أُعيد بناء صفحة المصحف المطبوع على فواصل الأسطر الرسمية: خمسة عشر سطرًا في كل صفحة، وضبط السطر بالكشيدة داخل الكلمات لا بتوسيع الفراغات.\n- أرقام الآيات داخل روزيتا كما في المصحف المطبوع.\n- صف عنوان يحمل الجزء والسورة، وإطار مزخرف يُرسم من هندسة الصفحة، ورقم الصفحة في عمود جانبي يتبع القارئ.\n- تكبير الصفحة بإيماءة القرص.\n- وضع النص المتصل كما هو دون تغيير.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The printed mushaf page is rebuilt on the official line breaks: fifteen fixed lines per page, justified by kashida inside the words rather than by widening the gaps.\n- Ayah numbers sit inside a rosette, as in the printed mushaf.\n- A head row carrying the juz and the surah, a decorated frame drawn from the page geometry, and the page number in a side column that follows the reader.\n- Pinch to zoom the page.\n- The continuous text mode is unchanged.\n- No new permissions, no ads, no tracking."
+  "versionCode": 25,
+  "versionName": "1.0.24",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.24/sakina_v1.0.24.apk",
+  "sha256": "7e74ca84e9ade0040f50c590aa3dca14d1127ed230fe5a8addaafb2f5c3b1de6",
+  "size": 119792458,
+  "notes": "- صفحة المصحف المطبوع تتبعك: رقم الصفحة في الشريط العلوي، وعدّاد الورد، وموضع القراءة المحفوظ، فتعود إلى حيث توقفت.\n- نقرة على الصفحة تُخفي الأشرطة للقراءة على الشاشة كاملة.\n- نقرة على آية تفتح قائمتها كما في وضع النص، ومنها العلامة المرجعية، والصفحة المعلَّمة تظهر بلونها في زاوية الصفحة.\n- شريط الصفحات الجانبي ينقلك إلى الصفحة فعليًا.\n- مِزلاج الحجم صار يكبّر صفحة المصحف: الصفحة تملأ الشاشة عند الحجم الافتراضي، وحتى ١٫٩ ضعف عند أقصاه. تباعد الأسطر مخفي في وضع الصفحات لأن الصفحة خمسة عشر سطرًا ثابتة.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The printed page follows you: the page number in the top bar, the wird counter and the saved reading position, so reopening lands where you stopped.\n- A tap on the page hides the bars, for reading full screen.\n- A tap on an ayah opens its actions as in text mode, bookmark included, and a bookmarked page shows its colour in the page corner.\n- The side page strip now moves you to the page.\n- The size control now zooms the printed page: it fits the screen at the default size and up to 1.9x at the top. Line spacing is hidden in page mode because the page is fifteen fixed lines.\n- No new permissions, no ads, no tracking."
 }
