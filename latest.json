@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "1.0.36",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.36/sakina_v1.0.36.apk",
-  "sha256": "8e4c6224d0e91e586d1b4a1b19d8694bb9368e9df3c75ddac10050d87b81b738",
-  "size": 119737218,
-  "notes": "- إصلاح: عند سحب الصفحة الأولى إلى الثانية كانت الصفحة التالية تصعد فوق خط الإطار وتقطع لوحة اسم السورة. الآن تصعد في الفراغ أسفل الإطار ولا تلمسه."
+  "versionCode": 38,
+  "versionName": "1.0.37",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.37/sakina_v1.0.37.apk",
+  "sha256": "b3e9d8c9dd72e44b4ea9feea6b1e4b1914ddae0ded3465b01e798499dc60f2d1",
+  "size": 119738594,
+  "notes": "- إصلاح: الإطار صار يساوي كتلة النص تمامًا في الصفحتين الأولى والثانية، عند كل حجم خط، ولا يقطع السطر الأخير. وفراغ السحب يبدأ من حدّ الإطار السفلي."
 }
