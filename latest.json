@@ -1,8 +1,1 @@
-{
-  "versionCode": 38,
-  "versionName": "1.0.37",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.37/sakina_v1.0.37.apk",
-  "sha256": "b3e9d8c9dd72e44b4ea9feea6b1e4b1914ddae0ded3465b01e798499dc60f2d1",
-  "size": 119738594,
-  "notes": "- إصلاح: الإطار صار يساوي كتلة النص تمامًا في الصفحتين الأولى والثانية، عند كل حجم خط، ولا يقطع السطر الأخير. وفراغ السحب يبدأ من حدّ الإطار السفلي."
-}
+{"versionCode": 39, "versionName": "1.0.38", "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.38/sakina_v1.0.38.apk", "sha256": "306a6b3c7df9df464f4c85b8f2cc166c0784523fd200bff095ddf9c7c4aad2cf", "size": 119739022, "notes": "- إصلاح: ارتفاع الصفحة لا يُقرأ من قياس قديم عند تغيير عرض الشاشة أو حجم النص. والصفحة المجاورة تُرسم بعرض الصفحة نفسه أثناء السحب."}
