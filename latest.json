@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "1.0.24",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.24/sakina_v1.0.24.apk",
-  "sha256": "7e74ca84e9ade0040f50c590aa3dca14d1127ed230fe5a8addaafb2f5c3b1de6",
-  "size": 119792458,
-  "notes": "- صفحة المصحف المطبوع تتبعك: رقم الصفحة في الشريط العلوي، وعدّاد الورد، وموضع القراءة المحفوظ، فتعود إلى حيث توقفت.\n- نقرة على الصفحة تُخفي الأشرطة للقراءة على الشاشة كاملة.\n- نقرة على آية تفتح قائمتها كما في وضع النص، ومنها العلامة المرجعية، والصفحة المعلَّمة تظهر بلونها في زاوية الصفحة.\n- شريط الصفحات الجانبي ينقلك إلى الصفحة فعليًا.\n- مِزلاج الحجم صار يكبّر صفحة المصحف: الصفحة تملأ الشاشة عند الحجم الافتراضي، وحتى ١٫٩ ضعف عند أقصاه. تباعد الأسطر مخفي في وضع الصفحات لأن الصفحة خمسة عشر سطرًا ثابتة.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The printed page follows you: the page number in the top bar, the wird counter and the saved reading position, so reopening lands where you stopped.\n- A tap on the page hides the bars, for reading full screen.\n- A tap on an ayah opens its actions as in text mode, bookmark included, and a bookmarked page shows its colour in the page corner.\n- The side page strip now moves you to the page.\n- The size control now zooms the printed page: it fits the screen at the default size and up to 1.9x at the top. Line spacing is hidden in page mode because the page is fifteen fixed lines.\n- No new permissions, no ads, no tracking."
+  "versionCode": 26,
+  "versionName": "1.0.25",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.25/sakina_v1.0.25.apk",
+  "sha256": "ba4d66244099f0e215a76e5078284dc35aa5dd4068066384af313ae15045e8b2",
+  "size": 119793798,
+  "notes": "- التلاوة تتبع القارئ: الآية التي تُتلى تُضاء في الصفحة، وفي صفحة المصحف المطبوع تنقلب الصفحة وحدها حين تتجاوز التلاوة الصفحة، وفي وضع النص يتبع القارئ الآية.\n- يعمل ذلك لآية واحدة، ولنطاق محفوظ، ولسورة كاملة.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The recitation follows the reader: the ayah being recited is lit on the page, the printed page turns by itself when the recitation moves past it, and in text mode the reader follows the ayah.\n- This works for a single ayah, for a memorisation range, and for a whole surah.\n- No new permissions, no ads, no tracking."
 }
