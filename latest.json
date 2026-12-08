@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "1.0.27",
-  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.27/sakina_v1.0.27.apk",
-  "sha256": "7363715622206bada9cad2ef5a3c29419a18258ea909be2b99458130504e7311",
-  "size": 119800318,
-  "notes": "- أدوات الصفحة المطبوعة لم تعد تغطي سطرًا من المصحف: صار لها شريط محجوز أسفل الشاشة، والصفحة تنتهي فوقه.\n- في شاشة كاملة تظهر الأدوات بلمسة على الصفحة، وتختفي وحدها بعد ثانيتين، وزر الرجوع يخرج منها.\n- إصلاح انزلاق الصفحة: لم تعد الصفحة تتحرك عند إخفاء الأشرطة، ولم يعد يظهر أسفل الصفحة السابقة أعلى الشاشة.\n- «تم الحفظ» صار بخط التطبيق نفسه، فلا يظهر مربعات فارغة.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The printed page's controls no longer cover a line of the mushaf: they sit in a reserved strip at the foot of the screen, and the page ends above it.\n- In fullscreen the controls come back with a tap on the page and leave on their own after two seconds; Back leaves fullscreen.\n- Fixed the page sliding when the bars hide: the page no longer moves, and the page above no longer shows at the top of the screen.\n- «تم الحفظ» now uses the app's own font, so it never falls back to empty boxes.\n- No new permissions, no ads, no tracking."
+  "versionCode": 29,
+  "versionName": "1.0.28",
+  "apkUrl": "https://github.com/sakinaquran/sakina-releases/releases/download/v1.0.28/sakina_v1.0.28.apk",
+  "sha256": "8732292beac36865986b2c27bbc3f9c329016ffab4211ac6a75d007f0798e812",
+  "size": 119715398,
+  "notes": "- صفحة المصحف رجعت إلى نسختها الأولى: صور صفحات مصحف المدينة كما هي، تُقلب كالكتاب، مع تكبير يبقي الخط حادًّا.\n- شريط الصفحة القديم رجع: عرض، طول، تصغير، تكبير، ملء الشاشة.\n- لا صلاحية جديدة، ولا إعلانات، ولا تتبّع.\n\n- The mushaf page is back to its first version: the Madinah page images as they are, turned like a book, with a zoom that keeps the strokes sharp.\n- The page's old bar is back: fit width, fit height, zoom out, zoom in, fullscreen.\n- No new permissions, no ads, no tracking."
 }
